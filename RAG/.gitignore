@@ -1,0 +1,94 @@
+# Build artifacts
+target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+
+# Environment variables and secrets (GCP-SECRETS-002)
+.env
+.env.*
+!.env.template
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+*-credentials.json
+service-account-key.json
+*-sa-key.json
+client_secret*.json
+
+# Storage
+storage/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS generated files
+Thumbs.db
+
+# Spring Boot
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# JetBrains
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Docker volumes
+docker-volumes/
+
+# Docker and test artifacts
+test-storage/
+*.test.txt
+
+# Test results
+/tmp/*-test-results.txt
+
+# Backup directories
+backups/
+
+# Service logs
+rag-*/logs/*.log
+rag-*/logs/*.gz
+# GCP Service Account Keys (DO NOT COMMIT)
+scripts/gcp/config/service-account-keys/
